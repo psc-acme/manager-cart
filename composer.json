@@ -1,0 +1,44 @@
+{
+    "name": "psc-acme/manager-cart",
+    "description": "Package manager-cart for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\ManagerCart\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.3",
+        "symfony/uid": "^7.0",
+        "symfony/serializer": "^7.0",
+        "guzzlehttp/guzzle": "^7.0",
+        "brick/math": "^0.12",
+        "symfony/filesystem": "^7.0",
+        "league/csv": "^9.0",
+        "psc-acme/bridge-cart": "^1.0",
+        "psc-acme/adapter-cart": "^1.0",
+        "psc-acme/service-cart": "^1.0"
+    },
+    "require-dev": {
+        "rector/rector": "^1.0",
+        "phpunit/phpunit": "^10.5"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
